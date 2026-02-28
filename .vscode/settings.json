@@ -1,0 +1,16 @@
+{
+    "projectColorizer.workspaceColor": "#a56f2c",
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#a56f2c",
+        "activityBar.foreground": "#FFFFFF",
+        "activityBarBadge.background": "#FFFFFF",
+        "activityBarBadge.foreground": "#a56f2c",
+        "statusBar.background": "#a56f2c",
+        "statusBar.foreground": "#FFFFFF",
+        "statusBarItem.hoverBackground": "#b67a30",
+        "titleBar.activeBackground": "#a56f2c",
+        "titleBar.activeForeground": "#FFFFFF",
+        "titleBar.inactiveBackground": "#7a582d",
+        "titleBar.inactiveForeground": "#FFFFFFb3"
+    }
+}

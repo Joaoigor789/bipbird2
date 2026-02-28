@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+            android:id="@+id/menuSobre"
+            android:title="@string/sobre"
+            android:icon="@drawable/info"/>
+    <item
+            android:id="@+id/menuConfig"
+            android:title="@string/configura_es"
+            android:icon="@drawable/settings"/>
+    <item
+            android:id="@+id/menuSair"
+            android:title="@string/sair"
+            android:icon="@drawable/sair"/>
+</menu>

@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "D:\\pl bloqued\\bipbird2\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "H:\\Android\\android-sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\pl bloqued\\bipbird2\\app\\.cxx\\Debug\\4o4c6vb1\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "H:\\Android\\android-sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\pl bloqued\\bipbird2\\app\\.cxx\\Debug\\4o4c6vb1\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "bipbird::@6890427a1f51a3e7e1df": {
+      "artifactName": "bipbird",
+      "abi": "x86",
+      "output": "D:\\pl bloqued\\bipbird2\\app\\build\\intermediates\\cxx\\Debug\\4o4c6vb1\\obj\\x86\\libbipbird.so",
+      "runtimeFiles": []
+    }
+  }
+}

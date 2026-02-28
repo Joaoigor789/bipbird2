@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0F172A">
+
+    <!-- TopBar -->
+    <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topBarConfig"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:background="#020617"
+            android:title="@string/configura_es"
+            android:titleTextColor="#FFFFFF"
+            app:titleCentered="true"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Conteúdo Scrollable -->
+    <ScrollView
+            android:id="@+id/scrollConfig"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:padding="24dp"
+            app:layout_constraintTop_toBottomOf="@id/topBarConfig"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="start">
+
+            <!-- Título -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Configurações do BipBird"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="24dp"/>
+
+            <!-- Switch Sensibilidade do Assovio -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchSensibilidade"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sensibilidade do Assovio"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="16dp"/>
+
+            <!-- Slider (SeekBar) Frequência -->
+            <TextView
+                    android:id="@+id/txtFrequencia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Faixa de Frequência: 2000Hz - 8000Hz"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderFrequencia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="1000"
+                    android:valueTo="12000"
+                    android:stepSize="500"
+                    android:value="2000"
+                    app:labelBehavior="gone"
+                    android:layout_marginBottom="24dp"/>
+
+            <!-- Switch Ignorar Chiado -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchChiado"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ignorar Chiados Fortes"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="16dp"/>
+
+            <!-- Botão Resetar Contador -->
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnResetContador"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Resetar Contador"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#EF4444"
+                    app:cornerRadius="20dp"
+                    app:elevation="6dp"
+                    android:layout_marginTop="24dp"/>
+
+            <!-- Botão Teste de Assovio -->
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTesteAssovio"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Testar Assovio"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#22C55E"
+                    app:cornerRadius="20dp"
+                    app:elevation="6dp"
+                    android:layout_marginTop="16dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
